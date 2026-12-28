@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Course project (Image Analysis & Machine Learning, Uppsala University): V-JEPA 2 on Ray-Ban Meta
 - Olivia Buhr
 - Marco Mosconi
